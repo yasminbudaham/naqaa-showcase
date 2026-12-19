@@ -5,27 +5,32 @@
 <p align="center"><b>شفتها؟ صوّرها. وخلّها نظيفة.</b><br>
 هاكاثون تطوير النسخة الثانية · المسار الأول: البيئة · الظفرة</p>
 
-<p align="center"><b>للجنة التحكيم (المطلوب في الهاكاثون)</b><br>
+<p align="center">
 <a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/badges/link-try-ar.png" alt="جرّبه مباشرة" height="38"></a> <a href="https://yasminbudaham.github.io/dirtna-showcase/docs/videos.html?only=demo"><img src="docs/badges/link-demo-ar.png" alt="فيديو العرض" height="38"></a> <a href="https://yasminbudaham.github.io/dirtna-showcase/docs/deck.html?lang=ar"><img src="docs/badges/link-deck-ar.png" alt="العرض التقديمي" height="38"></a> <a href="#علاقة-ديرتنا-بالخدمات-الموجودة"><img src="docs/badges/link-differs-ar.png" alt="كيف يختلف" height="38"></a> <a href="docs/SOURCES.md#ai-tools-used"><img src="docs/badges/link-ai-ar.png" alt="أدوات الذكاء الاصطناعي" height="38"></a>
 </p>
 
-<p align="center">المزيد<br>
+<p align="center">
 <a href="https://yasminbudaham.github.io/dirtna-showcase/docs/phone.html"><img src="docs/badges/link-phone-ar.png" alt="عرض الجوال على اللابتوب" height="28"></a> <a href="docs/Dirtna_Guide_for_Judges.pdf"><img src="docs/badges/link-guide-ar.png" alt="دليل لجنة التحكيم" height="28"></a> <a href="docs/TRY_THE_DEMO.md"><img src="docs/badges/link-accounts-ar.png" alt="حسابات التجربة" height="28"></a> <a href="docs/Dirtna_Proposal_Updated.pdf"><img src="docs/badges/link-proposal-ar.png" alt="المقترح" height="28"></a> <a href="https://yasminbudaham.github.io/dirtna-showcase/docs/videos.html?only=how"><img src="docs/badges/link-howto-ar.png" alt="فيديوهات الشرح" height="28"></a>
 </p>
 
 <p align="center">
-<a href="README.md"><img src="docs/badges/languages-ar.png" alt="العربية والإنجليزية" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/tested-ar.png" alt="جرّبه أشخاص حقيقيون من 15 إلى 17 ديسمبر" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/milestone3-ar.png" alt="اجتازت المرحلة الثالثة" height="30"></a> <a href="docs/CHANGES.md"><img src="docs/badges/version-ar.png" alt="النسخة 15" height="30"></a> <a href="docs/DATABASE_PLAN.md"><img src="docs/badges/database-ar.png" alt="قاعدة بيانات مشتركة ومباشرة" height="30"></a>
+<a href="README.md"><img src="docs/badges/languages-ar.png" alt="العربية والإنجليزية" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/tested-ar.png" alt="جرّبه أشخاص حقيقيون من 15 إلى 17 ديسمبر" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/milestone3-ar.png" alt="اجتازت المرحلة الثالثة" height="30"></a> <a href="docs/CHANGES.md"><img src="docs/badges/version-ar.png" alt="النسخة 16" height="30"></a> <a href="docs/DATABASE_PLAN.md"><img src="docs/badges/database-ar.png" alt="قاعدة بيانات مشتركة ومباشرة" height="30"></a>
 </p>
+
+
+<p align="center"><b>👩‍⚖️ للجنة التحكيم: ابدأوا من <a href="JUDGES.md">JUDGES.md</a></b> (ما يعمل مباشرة، كيف يعمل، كيف يُشغَّل، وما الجديد، بالإنجليزية)</p>
 
 > **اسم جديد:** ديرتنا (Dirtna) كان اسمه **نقاء** حتى ١٣ ديسمبر ٢٠٢٦، لأن اسم نقاء مستخدم من شركات أخرى. الشعار باقٍ: خلّها نظيفة.
 
 ## المشكلة
 تتعرض الشواطئ والمخيمات الصحراوية في الظفرة للنفايات ومواقد النار المتروكة مشتعلة والحيوانات المصابة. الزائر يراها، لكنه لا يعرف لمن يبلّغ، ولا إن كان قد تم التعامل معها.
 
-**بالأرقام:** الظفرة حوالي 60% من مساحة إمارة أبوظبي، 35,250 كم² ([دائرة البلديات والنقل، خطة الظفرة](https://pages.dmt.gov.ae/en/Urban-Planning/Plan-Al-Dhafra))، وأكثر من 700,000 زائر لمهرجان ليوا خلال 23 يوماً ([المكتب الإعلامي لأبوظبي](https://www.mediaoffice.abudhabi/en/arts-culture/liwa-international-festival-2026-liwa-2026-highlights-al-dhafra-region-as-leading-winter-tourism-destination-in-abu-dhabi/)).
+**بالأرقام:** الظفرة حوالي **60%** من مساحة إمارة أبوظبي (35,250 كم²)<sup>[1]</sup>، وأكثر من **700,000** زائر لمهرجان ليوا خلال 23 يوماً<sup>[2]</sup>.
+
+<sub>المراجع: [1] أكسفورد بيزنس جروب، *أبوظبي 2017: الظفرة* ([الرابط](https://oxfordbusinessgroup.com/reports/uae-abu-dhabi/2017-report/al-dhafra))، وأيضاً دائرة البلديات والنقل، *خطة الظفرة* ([الرابط](https://pages.dmt.gov.ae/en/Urban-Planning/Plan-Al-Dhafra)) · [2] المكتب الإعلامي لأبوظبي، *أبرز نتائج مهرجان ليوا الدولي 2026* ([الرابط](https://www.mediaoffice.abudhabi/en/arts-culture/liwa-international-festival-2026-liwa-2026-highlights-al-dhafra-region-as-leading-winter-tourism-destination-in-abu-dhabi/)). كل المصادر: [docs/SOURCES.md](docs/SOURCES.md)</sub>
 
 <p align="center"><b>في 30 ثانية</b></p>
-<table align="center"><tr><td align="center" width="33%"><a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/scan-sign-ar.jpg" alt="امسح" width="300"></a><br><b>امسح</b> اللوحة عند الشاطئ أو المخيم</td><td align="center" width="33%"><a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/step2-track-ar.jpg" alt="تابع" width="300"></a><br><b>تابع</b> برقم DR- بدون حساب</td><td align="center" width="33%"><a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/really-clean-ar.jpg" alt="أكّد" width="300"></a><br><b>أكّد</b> إنه صار نظيف، أو أعد فتح البلاغ</td></tr></table>
+<table align="center"><tr><td align="center" width="33%"><a href="docs/scan-sign-ar.jpg"><img src="docs/scan-sign-ar.jpg" alt="امسح" width="300"></a><br><b>امسح</b> اللوحة عند الشاطئ أو المخيم</td><td align="center" width="33%"><a href="docs/step2-track-ar.jpg"><img src="docs/step2-track-ar.jpg" alt="تابع" width="300"></a><br><b>تابع</b> برقم DR- بدون حساب</td><td align="center" width="33%"><a href="docs/really-clean-ar.jpg"><img src="docs/really-clean-ar.jpg" alt="أكّد" width="300"></a><br><b>أكّد</b> إنه صار نظيف، أو أعد فتح البلاغ</td></tr></table>
 
 <p align="center"><b>نظرة سريعة</b></p>
 <table align="center"><tr><td align="center"><b>60%</b><br>من أرض أبوظبي هي الظفرة</td><td align="center"><b>7</b><br>شواطئ ومخيمات بلوحة</td><td align="center"><b>3</b><br>مختبرون حقيقيون: اثنان غيّرا التطبيق وواحد سأل سؤالاً مهماً</td><td align="center"><b>0</b><br>حسابات مطلوبة للإبلاغ</td><td align="center"><b>2</b><br>لغتان: الإنجليزية والعربية</td><td align="center"><b>خلال 20 ثانية</b><br>لوصول البلاغ للفريق</td></tr></table>
@@ -48,7 +53,7 @@
 - [x] جرّبه أشخاص حقيقيون (مختبرتان عن بُعد، 15 ديسمبر)، مسجّل في سجل الأدلة، وآراؤهما غيّرت التطبيق
 - [x] مختبر ثالث في 17 ديسمبر (T3، DR-1012) سأل عن العمل بدون إنترنت: بعد أول زيارة تفتح الصفحة بدون إنترنت ويُرسل البلاغ عند عودة الشبكة
 - [x] **اجتياز المرحلة 3** (أُعلنت النتيجة 16 ديسمبر 2026)
-- [ ] تجربة بلوحات حقيقية في شاطئ أو مخيم واحد: بعد الهاكاثون (انظر خطة التجربة)
+- 🗓️ **مخطط:** تجربة بلوحات حقيقية في شاطئ أو مخيم واحد، بعد الهاكاثون (انظر خطة التجربة)
 
 **الاختبار:** أُجريت أول الاختبارات في 15 ديسمبر 2026، وأرسل المختبرون آراءهم عبر واتساب. أُضيف نموذج الرأي بعد ذلك، لذلك ينقل الفريق تلك الإجابات إلى النموذج من 16 ديسمبر. الاختبار مستمر: المختبرون الجدد يعبّئون النموذج بأنفسهم. كل تواصل واختبار حقيقي مسجّل بتاريخه في [سجل الأدلة](docs/evidence-log.csv)، بالأحرف الأولى أو الصفة فقط حفاظاً على الخصوصية، ويوضح كيف وصلت كل إجابة. ما ليس في السجل لا ندّعيه.
 
@@ -61,6 +66,7 @@
 - **للزوار:** صفحة جديدة "كيف يعمل" فيها "من أنت؟ اختر واحداً"، وبطاقة حارس جديدة بأختام الأماكن، وحالات متابعة أوضح، وزر الدخول في كل الصفحات.
 - **للموظفين والشركاء:** صفحة تقارير البيانات تحوّل كل الحالات إلى تقرير Excel (بدون أسماء الزوار أو أرقامهم).
 - **العرض:** عرض تقديمي بالعربية والإنجليزية، فيديو العرض وفيديوهات الشرح، دليل للحكام، أرقام مع مصادرها، وسجل البناء في الأسفل.
+- **للجنة التحكيم (19 ديسمبر):** [JUDGES.md](JUDGES.md) فيه ما يعمل مباشرة وما هو تجريبي، ورسائل أوضح في التتبع، وتحسينات بطاقة الحارس.
 - **التخطيط:** خطة التجربة و"من يشغّله وكم يكلّف".
 
 كل التغييرات نسخة بنسخة: [docs/CHANGES.md](docs/CHANGES.md)
@@ -103,7 +109,7 @@
 - [المشرف](docs/flows/admin.md)
 - [الجهة الشريكة (عرض فقط)](docs/flows/partner.md)
 
-<a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/home-ar.jpg" alt="الرئيسية"></a>
+<a href="docs/home-ar.jpg"><img src="docs/home-ar.jpg" alt="الرئيسية"></a>
 
 ## خطة التجربة (بعد الهاكاثون)
 تجربة صغيرة نقيس نتائجها، بعد موافقة البلدية أو صاحب المكان:
@@ -115,7 +121,7 @@
 | المدة | 4 أسابيع |
 | ماذا نقيس | البلاغات كل أسبوع، الوقت من البلاغ إلى المعالجة، البلاغات المعاد فتحها، الزوار الذين يؤكدون "صار نظيف" |
 | النتيجة الجيدة | 20 بلاغاً حقيقياً على الأقل، أغلبها يُعالج خلال يومين، ويرغب المكان في إبقاء اللوحات |
-| التكلفة | طباعة اللوحات؛ التطبيق يعمل على الخطط المجانية بهذا الحجم |
+| التكلفة | مجاناً للأماكن والبلدية. فريق نخلة يدفع طباعة اللوحات الست؛ التطبيق يعمل على الخطط المجانية بهذا الحجم |
 
 لماذا ليس الآن: اللوحات في الشواطئ والمخيمات العامة تحتاج موافقة أولاً، والبلاغات الحقيقية تحتاج فريقاً حقيقياً يعالجها. التطبيق واللوحات وصفحات الفرق جاهزة لذلك.
 
@@ -129,7 +135,7 @@
 | إنقاذ الحياة البرية (هيئة البيئة) | تصلها بلاغات الحيوانات المصابة مباشرة | **مجاناً دائماً** |
 | فريق نخلة | يشغّل التطبيق، يعتمد الموظفين، ويطبع لوحات التجربة | يتحمّل تكلفة التجربة |
 
-**تكلفة التجربة:** طباعة 6 لوحات (لوحتان في كل مكان من الأماكن الثلاثة)، يدفعها فريق نخلة. اللوحات مجانية للأماكن. التطبيق وقاعدة البيانات المشتركة يعملان على الخطط المجانية بهذا الحجم.
+**تكلفة التجربة:** التكلفة الوحيدة هي طباعة 6 لوحات (لوحتان في كل مكان من الأماكن الثلاثة). يدفعها فريق نخلة، فلا تدفع الأماكن ولا البلدية شيئاً. التطبيق وقاعدة البيانات المشتركة بدون تكلفة بهذا الحجم لأنهما يعملان على الخطط المجانية.
 
 **من يستفيد:** الزوار يجدون شواطئ ومخيمات أنظف، والفرق تعرف المكان بالضبط مع صورة، والبلدية ترى أي الأماكن تحتاج حاويات وزيارات أكثر.
 

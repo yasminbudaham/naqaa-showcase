@@ -4,6 +4,7 @@ Newest first. Every version stays below, so the whole journey can be checked.
 
 | Version | Date | In short |
 |---|---|---|
+| [Version 16](#version-16-19-dec--النسخة-16) | 19 Dec | JUDGES.md, clear Track messages, Guardian card fixes, working source links |
 | [Version 15](#version-15-18-dec--النسخة-15) | 18-19 Dec | How it works page, new Guardian card, readable track labels, Data reports page, Changes since Milestone 3, Who runs it and what it costs, feedback form note |
 | [Version 14.2](#version-142-17-dec--النسخة-142) | 17 Dec | README in judges' order, English and Arabic pitch decks, loading screen on Try it live |
 | [Version 14.1](#version-141-17-dec--النسخة-141) | 17 Dec | New README top (judges row first), build log, video slider, numbers with sources, light deck viewer |
@@ -22,6 +23,17 @@ Newest first. Every version stays below, so the whole journey can be checked.
 | [Check-in 2](#check-in-2-10-dec--المرحلة-الثانية) | 10 Dec | First working prototype in English and Arabic |
 | [Check-in 1](#check-in-1-5-dec--المرحلة-الأولى) | 5 Dec | QR sign at the place, no app or account |
 | [First idea](#first-idea-1-dec--الفكرة-الأولى) | 1 Dec | Early warning for coastal pollution |
+
+# Version 16 (19 Dec) | النسخة 16
+
+| What changed | Why |
+|---|---|
+| JUDGES.md: one page with what is live and what is sample, how it works (diagram and data), how to run it, what is new and where to see it, and report numbers to try | The organisers asked for one proof file |
+| Track: a clear message for each mistake (empty, letters, too short, too long, other prefix, not found) | Easier for visitors and judges |
+| Guardian card: stamps stay inside the card, "Card no." label, clearer next level, clearer "confirmed clean" wording | Feedback from the team owner |
+| How it works: switching role keeps your place on the page; home page How it works strip removed (it is in the menu) | Feedback from the team owner |
+| Data reports Excel: share is a real percentage (no green marks in Excel) | Feedback from the team owner |
+| README: references for In numbers, working source links, screenshots open as pictures, planned items marked Planned, clearer pilot cost | Broken links found while checking |
 
 # Version 15 (18 Dec) | النسخة 15
 

@@ -3,11 +3,11 @@
 Every outside fact used in Dirtna's proposal, README and pitch, with its link. Checked 17 December 2026.
 
 ## In numbers | بالأرقام
-In numbers: Al Dhafra is about 60% of Abu Dhabi's land, 35,250 km² ([DMT, Plan Al Dhafra](https://pages.dmt.gov.ae/en/Urban-Planning/Plan-Al-Dhafra)), and more than 700,000 people visited the Liwa festival in 23 days ([Abu Dhabi Media Office](https://www.mediaoffice.abudhabi/en/arts-culture/liwa-international-festival-2026-liwa-2026-highlights-al-dhafra-region-as-leading-winter-tourism-destination-in-abu-dhabi/)).
+The numbers in the README and the pitch deck come from these sources:
 
 | Source | What it supports | Used in |
 |---|---|---|
-| [DMT (Department of Municipalities and Transport): Plan Al Dhafra](https://pages.dmt.gov.ae/en/Urban-Planning/Plan-Al-Dhafra) | Al Dhafra is about 60% of Abu Dhabi's land, 35,250 km² (other sources give other figures, so we say "about 60%, according to DMT") | README "At a glance" and "In numbers", pitch deck slide 2, final post |
+| [Oxford Business Group: Abu Dhabi 2017, Al Dhafra](https://oxfordbusinessgroup.com/reports/uae-abu-dhabi/2017-report/al-dhafra) and [DMT: Plan Al Dhafra](https://pages.dmt.gov.ae/en/Urban-Planning/Plan-Al-Dhafra) (the DMT page can be slow or move) | Al Dhafra is about 60% of Abu Dhabi's land, 35,250 km² (other sources give other figures, so we say "about 60%, according to DMT") | README "At a glance" and "In numbers", pitch deck slide 2, final post |
 | [Abu Dhabi Media Office: Liwa International Festival 2026 highlights](https://www.mediaoffice.abudhabi/en/arts-culture/liwa-international-festival-2026-liwa-2026-highlights-al-dhafra-region-as-leading-winter-tourism-destination-in-abu-dhabi/) | 700,000+ visitors in 23 days (12 Dec 2025 to 3 Jan 2026) | README "In numbers", pitch deck slide 2 |
 
 ## Existing government reporting services (how Dirtna fits)
@@ -28,7 +28,7 @@ These shaped the first idea before it was narrowed to QR signs.
 - [The National: report illegal marine activity to 800-555](https://www.thenationalnews.com/uae/environment/saadiyat-beaches-reopen-two-weeks-after-oil-spill-1.281723)
 - [EMSA: CleanSeaNet Service](https://www.emsa.europa.eu/component/flexicontent/weblink/21/4502/5.html)
 - [NOAA: Marine Debris Tracker logs 2 million items](https://blog.marinedebris.noaa.gov/node/301)
-- [Ocean Conservancy: Clean Swell FAQ](https://oceanconservancy.org/?p=102495)
+- [Ocean Conservancy: Clean Swell FAQ](https://oceanconservancy.org/clean-swell-faq/)
 - [Abu Dhabi Media Office: EAD and ADNOC marine water quality data](https://www.mediaoffice.abudhabi/en/environment/environment-agency-abu-dhabi-partners-with-adnoc-to-enhance-environmental-coastal-conservation-across-the-emirate)
 - [Khaleej Times: Dubai Police drones and satellite tech for marine pollution](https://www.khaleejtimes.com/dubai-police-drones-marine-pollution-oil-spills-response-satellite-tech)
 

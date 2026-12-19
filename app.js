@@ -232,9 +232,16 @@ function trackModal(num) {
   setTimeout(() => { const i = $("trk"); if (i) { i.focus(); if (num) trackFind(); } }, 60);
 }
 function trackFind() {
-  const n = ($("trk").value || "").replace(/\D/g, ""), box = $("trkres"); if (!n) return toast("🔎", t("Type the report number.", "اكتب رقم البلاغ."));
+  /* v16: a clear message for each kind of mistake */
+  const raw = ($("trk").value || "").trim().toUpperCase().replace(/\s/g, ""), box = $("trkres"), body = raw.replace(/^DR-?/, ""), n = body.replace(/\D/g, "");
+  const err = (h, m) => { box.innerHTML = `<div class="trkerr"><b>${h}</b>${m}</div>`; const i = $("trk"); if (i) i.focus(); };
+  if (!raw) return err(t("Type your report number", "اكتب رقم بلاغك"), t("You can find it in your message or email, for example DR-1004.", "تجده في رسالتك أو بريدك، مثل DR-1004."));
+  if (/^[A-Z]{2}-?/.test(raw) && !/^DR/.test(raw)) return err(t("This is not a Dirtna number", "هذا ليس رقم ديرتنا"), t("Dirtna report numbers start with DR-, for example DR-1004.", "أرقام بلاغات ديرتنا تبدأ بـ DR-، مثل DR-1004."));
+  if (/\D/.test(body)) return err(t("Numbers only", "أرقام فقط"), t("Type only the 4 digits after DR-, for example 1004.", "اكتب الأرقام الأربعة بعد DR- فقط، مثل 1004."));
+  if (n.length < 4) return err(t("The number is too short", "الرقم قصير"), t(`Report numbers have 4 digits. You typed ${n.length}.`, `رقم البلاغ من 4 أرقام. كتبت ${n.length}.`));
+  if (n.length > 4) return err(t("The number is too long", "الرقم طويل"), t(`Report numbers have 4 digits. You typed ${n.length}.`, `رقم البلاغ من 4 أرقام. كتبت ${n.length}.`));
   const rep = DB.reports.find(x => x.code === "DR-" + n);
-  if (!rep) { box.innerHTML = `<p class="trkerr">${t(`No report DR-${n} on this device. Check the number.`, `لا يوجد بلاغ DR-${n} على هذا الجهاز. تأكد من الرقم.`)}</p>`; return; }
+  if (!rep) return err(t(`Report DR-${n} was not found`, `لم نجد البلاغ DR-${n}`), t("Check the number in your message or email and try again. A report sent a moment ago can take up to 20 seconds to appear.", "تأكد من الرقم في رسالتك أو بريدك وحاول مرة أخرى. البلاغ المرسل قبل لحظات قد يحتاج حتى 20 ثانية ليظهر."));
   const idx = stIdx(rep.status), steps = rep.status === "rejected" ? "" : `<ol class="tsteps">${DIRTNA.status.map((s, i) => `<li class="${i < idx || rep.status === "cleared" ? "done" : i === idx ? "now" : ""}"><i></i>${esc(L(s))}</li>`).join("")}</ol>`;
   box.innerHTML = `<div class="tcard"><div class="tchead"><span class="tic" style="color:${type(rep.type).color}">${ic(tIcon(rep.type))}</span><div><b>${esc(typeLabel(rep))}</b><small>${esc(rep.code)} · ${esc(L(place(rep.place)))} · ${when(rep.createdAt)}</small></div>${badge(rep.status)}</div>${steps}
     <a class="btn sm ghost" href="#/track/${rep.code}" onclick="closeModal()">${t("Full details and photos", "كل التفاصيل والصور")} ${ic("arrow")}</a></div>${cleanBox(rep)}`;
@@ -242,7 +249,7 @@ function trackFind() {
 /* v11: "Is it really clean?" The visitor confirms the clean-up, or reopens the report with a photo */
 function cleanBox(rep) {
   if (rep.status !== "cleared") return "";
-  if (rep.confirmed) return `<div class="cleanbox ok">${ic("check")} <b>${t("Confirmed clean by a visitor", "زائر أكّد إن المكان نظيف")}</b><small>${when(rep.confirmed.at)}</small></div>`;
+  if (rep.confirmed) return `<div class="cleanbox ok">${ic("check")} <b>${t("Cleared by the team. The visitor who reported it checked and confirmed it is really clean.", "نظّفه الفريق، والزائر اللي بلّغ عنه تأكد إن المكان صار نظيف فعلاً.")}</b><small>${t("Visitor confirmed", "تأكيد الزائر")} ${when(rep.confirmed.at)}</small></div>`;
   return `<div class="cleanbox"><b>${t("Is it really clean now?", "هل صار المكان نظيف فعلاً؟")}</b><p class="note">${t("The team says this place is cleared. If you were there, you can tell us.", "الفريق يقول إن المكان تمت معالجته. إذا كنت هناك، تقدر تخبرنا.")}</p>
     <button class="btn green w" onclick="confirmClean('${rep.code}')">✅ ${t("Yes, it is clean", "نعم، صار نظيف")}</button>
     <button class="btn ghost w" style="margin-top:8px" onclick="reopenAsk('${rep.code}')">${ic("camera")} ${t("Still dirty: reopen with a photo", "لسا موسخ: أعد فتح البلاغ مع صورة")}</button></div>`;
@@ -310,7 +317,7 @@ const VIEWS = {
       ${staff ? `<div class="herobtns"><a class="btn green" href="${{ admin: "#/admin", team: "#/team", partner: "#/partner" }[S.session.role]}">${ic("arrow")} ${t({ admin: "Go to the control room", team: "Go to my tasks", partner: "Go to the partner view" }[S.session.role], { admin: "إلى غرفة التحكم", team: "إلى مهامي", partner: "إلى عرض الشريك" }[S.session.role])}</a></div>` : `<div class="herobtns"><button class="btn green" onclick="snapNow()">${ic("camera")} ${t("Report now", "بلّغ الآن")}</button> <button class="btn ghost" onclick="trackModal()">${t("Track my report", "تتبع بلاغي")}</button></div>`}</div>
       <img src="assets/logo-loader.webp" alt="Dirtna | ديرتنا - Khalleeha Nadheefa">
       <button class="scrollhint" onclick="location.hash='#/how'" aria-label="${t("See how it works", "شاهد كيف يعمل")}"><span>${t("How it works", "كيف يعمل")}</span>${ic("down")}</button></section>
-    <a class="howlink" id="how" href="#/how"><div><b>${t("New here? See how Dirtna works", "جديد هنا؟ شوف كيف تعمل ديرتنا")}</b><div class="hl-steps"><span>📷 ${t("Scan or snap", "امسح أو صوّر")}</span><span>📝 ${t("Report", "بلّغ")}</span><span>🧹 ${t("Team acts", "الفريق يتحرك")}</span><span>✅ ${t("See it cleared", "شوفه انحل")}</span></div></div><span class="btn sm green">${t("How it works", "كيف يعمل")} ${ic("arrow")}</span></a>
+    <span id="how"></span>
     ${middle}
     <div class="g2 homeg"><div class="card"><h2>${ic("map")} ${t("Places now", "حالة الأماكن الآن")}</h2>${mapView(staff ? "staff" : "public")}
       <p class="note exnote">${ic("dots")} ${t("Statuses come from example reports while Dirtna is a prototype.", "الحالات مأخوذة من بلاغات تجريبية لأن ديرتنا نموذج أولي.")}</p></div>
@@ -658,15 +665,15 @@ function guardStamps(un) {
 }
 VIEWS.guardian = function () {
   const u = me(); if (!u || S.session.role !== "visitor") return `<div class="gd-join"><div class="gd-badge">🛡️</div><h2>${t("Guardian card", "بطاقة حارس الديرة")}</h2><p>${t("Join free to collect a stamp for every place you help clean. You can still report without an account.", "سجّل مجاناً لتجمع ختم لكل مكان تساعد في تنظيفه. وتقدر تبلّغ بدون حساب.")}</p><div class="row" style="justify-content:center"><a class="btn green" href="#/login" onclick="S.showRegister=true;S.staffReq=false">${t("Join free", "سجّل مجاناً")}</a><a class="btn ghost" href="#/login" onclick="S.showRegister=false">${t("Sign in", "الدخول")}</a></div></div>`;
-  const ss = guardStamps(u.username), n = ss.length, code = "GD-" + (hashPw(u.username, "guard") + "").replace(/\W/g, "").slice(-4).toUpperCase(), slots = Math.max(6, Math.ceil((n + 1) / 6) * 6);
+  const ss = guardStamps(u.username), n = ss.length, code = "GD-" + (hashPw(u.username, "guard") + "").replace(/\W/g, "").slice(-4).toUpperCase(), slots = Math.max(5, Math.ceil((n + 1) / 5) * 5);
   const open = DB.reports.filter(r => r.reporter === u.username && !["cleared", "rejected"].includes(r.status)).length;
   const lv = GUARD_LEVELS.filter(g => n >= g[0]).pop(), nx = GUARD_LEVELS.find(g => n < g[0]), pct = Math.min(100, Math.round(n / 8 * 100)), C = 2 * Math.PI * 52;
   const since = ss.length ? fdateG(ss[0].at) : "";
   return `<div class="gd">
-  <section class="gd-card"><div class="gd-waves"></div><div class="gd-top"><span class="gd-brand"><img src="assets/logo-loader.webp" alt="">DIRTNA · ديرتنا</span><span class="gd-code">${esc(code)}</span></div>
+  <section class="gd-card"><div class="gd-waves"></div><div class="gd-top"><span class="gd-brand"><img src="assets/logo-loader.webp" alt="">DIRTNA · ديرتنا</span><span class="gd-code" title="${t("Your card number. Show it at a clean-up day or share it with the team.", "رقم بطاقتك. أظهره في يوم التنظيف أو شاركه مع الفريق.")}"><small>${t("Card no.", "رقم البطاقة")}</small>${esc(code)}</span></div>
     <div class="gd-mid"><div class="gd-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="bg"/><circle cx="60" cy="60" r="52" class="fg" style="stroke-dasharray:${C};stroke-dashoffset:${C * (1 - pct / 100)}"/></svg><div><b>${n}</b><small>${t("places", "أماكن")}</small></div></div>
       <div class="gd-who"><small>${t("Guardian card", "بطاقة حارس الديرة")}</small><h1>${lv ? `${lv[1]} ${t(lv[2], lv[3])}` : t("New guardian", "حارس جديد")}</h1>
-      <p>${nx ? t(`${nx[0] - n} more ${nx[0] - n === 1 ? "place" : "places"} to reach ${nx[2]} ${nx[1]}`, `باقي ${nx[0] - n} ${nx[0] - n === 1 ? "مكان" : "أماكن"} لتوصل ${nx[3]} ${nx[1]}`) : t("You reached the top level. Thank you!", "وصلت لأعلى مستوى. شكراً لك!")}</p>
+      <p>${nx ? t(`Next level: ${nx[2]} ${nx[1]}. ${nx[0] - n} more cleared ${nx[0] - n === 1 ? "report" : "reports"} to go (any place, beach or desert).`, `المستوى القادم: ${nx[3]} ${nx[1]}. باقي ${nx[0] - n} ${nx[0] - n === 1 ? "بلاغ" : "بلاغات"} تتم معالجتها (أي مكان، شاطئ أو صحراء).`) : t("You reached the top level. Thank you!", "وصلت لأعلى مستوى. شكراً لك!")}</p>
       ${since ? `<span class="gd-since">${t("Guardian since", "حارس منذ")} ${since}</span>` : ""}</div></div>
     <p class="gd-how">${t("A place stamp each time your report is cleared. Confirm it is really clean to help the team.", "ختم المكان كل ما تمت معالجة بلاغك. أكّد إنه صار نظيف عشان تساعد الفريق.")}</p></section>
   <div class="card"><div class="gd-h"><h2>${ic("pin")} ${t("My place stamps", "أختام أماكني")} · ${n}</h2><a class="btn green sm" href="#/report">${ic("camera")} ${t("Next report", "بلاغ جديد")}</a></div>
@@ -868,6 +875,8 @@ upgradeUsers();
 if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 /* ---------- How it works page (Version 10) ---------- */
+/* v16: switching role keeps the page where it is */
+function hwPick(i) { const y = window.scrollY; S.howRole = i; render(); requestAnimationFrame(() => window.scrollTo(0, y)); }
 function howPage(H) {
   const R = H.roles, k = Math.min(S.howRole || 0, R.length - 1), r = R[k], arrowSide = S.lang === "ar" ? "←" : "→";
   return `<section class="hw-hero" style="--c:${H.color};--c2:${H.color2}">
@@ -879,7 +888,7 @@ function howPage(H) {
   <h2 class="hw-h2"><span>2</span>${t("Try it now: start with any of them", "جرّبه الحين: ابدأ بأي واحدة")}</h2>
   <div class="hw-try">${H.tryit.map((s, i) => `<button class="hw-tile" style="--t:${s[6]}" onclick="${s[5]}"><span class="hw-tic">${ic(s[0])}</span><b>${t(s[1], s[2])}</b><small>${t(s[3], s[4])}</small><span class="hw-go">${t("Open", "افتح")} ${arrowSide}</span></button>`).join("")}</div>
   <h2 class="hw-h2"><span>3</span>${t("Who are you? Pick one", "منو أنت؟ اختر واحد")}</h2>
-  <div class="hw-tabs" role="tablist">${R.map((x, i) => `<button role="tab" aria-selected="${i === k}" class="${i === k ? "on" : ""}" style="--c:${x.color}" onclick="S.howRole=${i};render()"><span>${x.emo}</span>${t(x.en, x.ar)}</button>`).join("")}</div>
+  <div class="hw-tabs" role="tablist">${R.map((x, i) => `<button role="tab" aria-selected="${i === k}" class="${i === k ? "on" : ""}" style="--c:${x.color}" onclick="hwPick(${i})"><span>${x.emo}</span>${t(x.en, x.ar)}</button>`).join("")}</div>
   <article class="hw-role" style="--c:${r.color}"><div class="hw-rl"><div class="hw-rh"><span class="hw-remo">${r.emo}</span><div><b>${t(r.en, r.ar)}</b><small>${t(r.whoEn, r.whoAr)}</small></div></div>
     <ol class="hw-tl">${r.steps.map((s, i) => `<li><span class="hw-dot">${i + 1}</span><div><b>${t(s[0], s[1])}</b><p>${t(s[2], s[3])}</p></div></li>`).join("")}</ol></div>
     <div class="hw-card"><div class="hw-phone"><span class="hw-notch"></span><div class="hw-screen"><span class="hw-pemo">${r.emo}</span><b>${t(r.en, r.ar)}</b>
@@ -922,7 +931,7 @@ function xlsx(sheets, brand) {
 <fonts count="5">${font(0, 11)}${font(1, 18, "FFFFFF")}${font(1, 11, "FFFFFF")}${font(1, 11)}${font(0, 10, "666666", 1)}</fonts>
 <fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF${B}"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FF${tint}"/><bgColor indexed="64"/></patternFill></fill></fills>
 <borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border>${bd}</borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>
-<cellXfs count="9">${xf(0, 0, 0)}${xf(1, 2, 0, 0, 'vertical="center"')}${xf(2, 2, 1, 0, 'vertical="center" wrapText="1"')}${xf(0, 0, 1, 0, 'vertical="top" wrapText="1"')}${xf(0, 0, 1, 164)}${xf(3, 3, 1)}${xf(3, 3, 1, 164)}${xf(4, 0, 0)}${xf(0, 0, 1, 1)}</cellXfs>
+<cellXfs count="10">${xf(0, 0, 0)}${xf(1, 2, 0, 0, 'vertical="center"')}${xf(2, 2, 1, 0, 'vertical="center" wrapText="1"')}${xf(0, 0, 1, 0, 'vertical="top" wrapText="1"')}${xf(0, 0, 1, 164)}${xf(3, 3, 1)}${xf(3, 3, 1, 164)}${xf(4, 0, 0)}${xf(0, 0, 1, 1)}${xf(0, 0, 1, 9)}</cellXfs>
 <cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
   const sheetXml = sh => { const merges = []; let rows = "";
     sh.rows.forEach((r, ri) => { if (r.merge) merges.push(`A${ri + 1}:${col(sh.cols.length - 1)}${ri + 1}`);
@@ -998,7 +1007,7 @@ function drExcel(level) {
     hd([t("Number", "الرقم"), t("Date", "التاريخ"), t("Place", "المكان"), t("Type", "النوع"), t("Status", "الحالة"), t("Urgent", "عاجل"), t("Hours to clear", "ساعات المعالجة"), t("Reopened", "أُعيد فتحه"), t("Confirmed clean", "مؤكد نظافته"), t("Photos", "الصور")]), ...caseRows,
     { c: [t("Total", "المجموع"), { f: `COUNTA(A${n0}:A${n1})` }, "", "", "", "", { f: `IFERROR(AVERAGE(G${n0}:G${n1}),0)` }, "", "", { f: `SUM(J${n0}:J${n1})` }], s: [5, 5, 5, 5, 5, 5, 6, 5, 5, 5] }] };
   const totals = { name: t("Totals", "المجاميع"), cols: [30, 14, 14], rows: [title(`Dirtna · ${t("Totals", "المجاميع")}`, 3), sub(`${where} · ${per}`, 3), hd([t("Place or type", "المكان أو النوع"), t("Cases", "البلاغات"), t("Share", "النسبة")]),
-    ...st.byPlace.map(([k, v]) => ({ c: [L(place(k)), v, +(v / st.n * 100).toFixed(0) + "%"], s: [3, 8, 3] })), { c: ["", "", ""] }, ...st.byType.map(([k, v]) => ({ c: [tName(k), v, +(v / st.n * 100).toFixed(0) + "%"], s: [3, 8, 3] }))] };
+    ...st.byPlace.map(([k, v]) => ({ c: [L(place(k)), v, v / st.n], s: [3, 8, 9] })), { c: ["", "", ""] }, ...st.byType.map(([k, v]) => ({ c: [tName(k), v, v / st.n], s: [3, 8, 9] }))] };
   const sheets = [cases, totals];
   if (level === "full") {
     const kp = [[t("Cases", "البلاغات"), st.n], [t("Cleared", "تمت معالجتها"), st.cleared], [t("Still open", "ما زالت مفتوحة"), st.open], [t("Urgent", "عاجلة"), st.urgent], [t("Animals reported", "حيوانات تم التبليغ عنها"), st.animals], [t("Reopened by visitors", "أعاد الزوار فتحها"), st.reopened], [t("Confirmed clean by visitors", "أكد الزوار نظافتها"), st.confirmed], [t("Average hours to clear", "متوسط ساعات المعالجة"), +st.avgH.toFixed(1)], [t("Slowest (hours)", "الأبطأ (ساعات)"), +st.maxH.toFixed(1)]];

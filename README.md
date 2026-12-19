@@ -3,27 +3,31 @@
 <p align="center"><b>See it? Snap it. We'll clear it.</b><br>
 Tatweer Hackathon Edition 2 · Track 1: Environment · Al Dhafra</p>
 
-<p align="center"><b>For the judges (what the hackathon asks for)</b><br>
+<p align="center">
 <a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/badges/link-try-en.png" alt="Try it live" height="38"></a> <a href="https://yasminbudaham.github.io/dirtna-showcase/docs/videos.html?only=demo"><img src="docs/badges/link-demo-en.png" alt="Demo video" height="38"></a> <a href="https://yasminbudaham.github.io/dirtna-showcase/docs/deck.html"><img src="docs/badges/link-deck-en.png" alt="Pitch deck" height="38"></a> <a href="#how-dirtna-fits-with-what-already-exists"><img src="docs/badges/link-differs-en.png" alt="How it differs" height="38"></a> <a href="docs/SOURCES.md#ai-tools-used"><img src="docs/badges/link-ai-en.png" alt="AI tools used" height="38"></a>
 </p>
 
-<p align="center">More<br>
+<p align="center">
 <a href="https://yasminbudaham.github.io/dirtna-showcase/docs/phone.html"><img src="docs/badges/link-phone-en.png" alt="Phone view on a laptop" height="28"></a> <a href="docs/Dirtna_Guide_for_Judges.pdf"><img src="docs/badges/link-guide-en.png" alt="Guide for judges" height="28"></a> <a href="docs/TRY_THE_DEMO.md"><img src="docs/badges/link-accounts-en.png" alt="Demo accounts" height="28"></a> <a href="docs/Dirtna_Proposal_Updated.pdf"><img src="docs/badges/link-proposal-en.png" alt="Proposal" height="28"></a> <a href="https://yasminbudaham.github.io/dirtna-showcase/docs/videos.html?only=how"><img src="docs/badges/link-howto-en.png" alt="How-to videos" height="28"></a>
 </p>
 
 <p align="center">
-<a href="README.ar.md"><img src="docs/badges/languages-en.png" alt="English and Arabic" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/tested-en.png" alt="Tested by real people, 15 to 17 Dec" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/milestone3-en.png" alt="Milestone 3 passed" height="30"></a> <a href="docs/CHANGES.md"><img src="docs/badges/version-en.png" alt="Version 15" height="30"></a> <a href="docs/DATABASE_PLAN.md"><img src="docs/badges/database-en.png" alt="Shared live database" height="30"></a>
+<a href="README.ar.md"><img src="docs/badges/languages-en.png" alt="English and Arabic" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/tested-en.png" alt="Tested by real people, 15 to 17 Dec" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/milestone3-en.png" alt="Milestone 3 passed" height="30"></a> <a href="docs/CHANGES.md"><img src="docs/badges/version-en.png" alt="Version 16" height="30"></a> <a href="docs/DATABASE_PLAN.md"><img src="docs/badges/database-en.png" alt="Shared live database" height="30"></a>
 </p>
+
+<p align="center"><b>👩‍⚖️ Judges: start with <a href="JUDGES.md">JUDGES.md</a></b> (what is live, how it works, how to run it, what is new)</p>
 
 > **New name:** Dirtna | ديرتنا ("our homeland" in Emirati) was called **Naqaa** until 13 Dec 2026. We renamed it because the name Naqaa is already used by other companies. The slogan stays: Khalleeha Nadheefa | خلّها نظيفة.
 
 ## The problem
 Beaches and desert camps in Al Dhafra get rubbish, fire pits left burning and injured animals. Visitors see them, but don't know who to tell, or whether anything was done.
 
-**In numbers:** Al Dhafra is about 60% of Abu Dhabi's land, 35,250 km² ([DMT, Plan Al Dhafra](https://pages.dmt.gov.ae/en/Urban-Planning/Plan-Al-Dhafra)), and more than 700,000 people visited the Liwa festival in 23 days ([Abu Dhabi Media Office](https://www.mediaoffice.abudhabi/en/arts-culture/liwa-international-festival-2026-liwa-2026-highlights-al-dhafra-region-as-leading-winter-tourism-destination-in-abu-dhabi/)).
+**In numbers:** Al Dhafra is about **60%** of Abu Dhabi's land (35,250 km²)<sup>[1]</sup>, and more than **700,000** people visited the Liwa festival in 23 days<sup>[2]</sup>.
+
+<sub>References: [1] Oxford Business Group, *Abu Dhabi 2017: Al Dhafra* ([link](https://oxfordbusinessgroup.com/reports/uae-abu-dhabi/2017-report/al-dhafra)), also DMT, *Plan Al Dhafra* ([link](https://pages.dmt.gov.ae/en/Urban-Planning/Plan-Al-Dhafra)) · [2] Abu Dhabi Media Office, *Liwa International Festival 2026 highlights* ([link](https://www.mediaoffice.abudhabi/en/arts-culture/liwa-international-festival-2026-liwa-2026-highlights-al-dhafra-region-as-leading-winter-tourism-destination-in-abu-dhabi/)). All sources: [docs/SOURCES.md](docs/SOURCES.md)</sub>
 
 <p align="center"><b>In 30 seconds</b></p>
-<table align="center"><tr><td align="center" width="33%"><a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/scan-sign.jpg" alt="1. Scan" width="300"></a><br><b>1. Scan</b> the sign at the beach or camp</td><td align="center" width="33%"><a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/step2-track.jpg" alt="2. Track" width="300"></a><br><b>2. Track</b> with the DR- number, no account</td><td align="center" width="33%"><a href="https://yasminbudaham.github.io/dirtna-showcase/"><img src="docs/really-clean.jpg" alt="3. Confirm" width="300"></a><br><b>3. Confirm</b> it is really clean, or reopen it</td></tr></table>
+<table align="center"><tr><td align="center" width="33%"><a href="docs/scan-sign.jpg"><img src="docs/scan-sign.jpg" alt="1. Scan" width="300"></a><br><b>1. Scan</b> the sign at the beach or camp</td><td align="center" width="33%"><a href="docs/step2-track.jpg"><img src="docs/step2-track.jpg" alt="2. Track" width="300"></a><br><b>2. Track</b> with the DR- number, no account</td><td align="center" width="33%"><a href="docs/really-clean.jpg"><img src="docs/really-clean.jpg" alt="3. Confirm" width="300"></a><br><b>3. Confirm</b> it is really clean, or reopen it</td></tr></table>
 
 <p align="center"><b>At a glance</b></p>
 <table align="center"><tr><td align="center"><b>60%</b><br>of Abu Dhabi's land is Al Dhafra</td><td align="center"><b>7</b><br>beaches and camps with a sign</td><td align="center"><b>3</b><br>real testers: 2 changed the app, 1 asked a key question</td><td align="center"><b>0</b><br>accounts needed to report</td><td align="center"><b>2</b><br>languages: English and Arabic</td><td align="center"><b>within 20 seconds</b><br>for a report to reach the team</td></tr></table>
@@ -46,7 +50,7 @@ Dirtna starts from a **QR sign at the place itself**.
 - [x] Tested by real people (2 testers, remotely, 15 Dec), logged in the evidence log, and their feedback changed the app
 - [x] A third tester on 17 Dec (T3, DR-1012) asked about no internet: after the first visit the page opens offline and the report is sent when the signal is back
 - [x] **Milestone 3 passed** (result announced 16 Dec 2026)
-- [ ] Pilot with real signs at one beach or camp: after the hackathon (see the pilot plan)
+- 🗓️ **Planned:** pilot with real signs at one beach or camp, after the hackathon (see the pilot plan)
 
 **Testing:** the first tests took place on 15 Dec 2026, with feedback given by WhatsApp. The online feedback form was added after that, so those answers are copied into the form by the team from 16 Dec. Testing is still going on: new testers fill in the form themselves. Every real contact and test is logged with its date in [docs/evidence-log.csv](docs/evidence-log.csv), using initials or roles only for privacy, and it shows how each answer came in. If it is not in the log, it is not claimed.
 
@@ -59,6 +63,7 @@ Milestone 3 was submitted on 15 Dec 2026. Since then:
 - **For visitors:** a new How it works page with "Who are you? Pick one", a new Guardian card with place stamps, easy-to-read track labels, and Sign in on every page.
 - **For staff and partners:** a Data reports page that turns all cases into an Excel report (no visitor names or numbers).
 - **Showing it:** pitch deck in English and Arabic, demo and how-to videos, a Guide for Judges, numbers with sources, and the build log below.
+- **For the judges (19 Dec):** [JUDGES.md](JUDGES.md) with what is live and what is sample, clear Track messages, and the Guardian card fixes.
 - **Planning:** a pilot plan and "Who runs it and what it costs".
 
 Every change, version by version: [docs/CHANGES.md](docs/CHANGES.md)
@@ -113,7 +118,7 @@ A small, measured pilot, once the municipality or the place owner gives permissi
 | How long | 4 weeks |
 | We count | Reports each week, time from report to cleared, reports reopened, visitors who confirm "really clean" |
 | A good result | At least 20 real reports, most cleared within 2 days, and the place wants to keep the signs |
-| Cost | Printing the signs; the app runs on free plans at this size |
+| Cost | Free for the places and the municipality. Team Nakhla pays for printing the 6 signs; the app runs on free plans at this size |
 
 Why not now: signs on public beaches and camps need permission first, and real reports need a real crew to act on them. The app, the signs and the team views are ready for it.
 
@@ -127,7 +132,7 @@ Why not now: signs on public beaches and camps need permission first, and real r
 | Wildlife rescue (EAD) | Gets injured animal reports straight away | **Free, always** |
 | Team Nakhla | Runs the app, approves staff, prints the pilot signs | Covers the pilot |
 
-**Pilot cost:** printing 6 signs (2 at each of the 3 places), paid by Team Nakhla. The signs are free for the places. The app and the shared database run on free plans at this size.
+**Pilot cost:** the only cost is printing 6 signs (2 at each of the 3 places). Team Nakhla pays for it, so the places and the municipality pay nothing. The app and the shared database cost nothing at this size, because they run on free plans.
 
 **Who benefits:** visitors get cleaner beaches and camps, crews get the exact place and a photo, and the municipality sees which places need more bins and more visits.
 
@@ -136,7 +141,7 @@ Why not now: signs on public beaches and camps need permission first, and real r
 ## Next steps
 - Phone notifications for the teams
 - The pilot plan below
-- Numbers for the municipality: reports per place, time to clear, busy weekends
+- Numbers for the municipality: **started in Version 15** as the Data reports page (reports per place, type and month, time to clear); next: busy days and a live chart
 
 ## Project journey
 **Build log: how Dirtna grew, 1 to 19 Dec**
