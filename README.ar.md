@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-<a href="README.md"><img src="docs/badges/languages-ar.png" alt="العربية والإنجليزية" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/tested-ar.png" alt="جرّبه أشخاص حقيقيون من 15 إلى 17 ديسمبر" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/milestone3-ar.png" alt="اجتازت المرحلة الثالثة" height="30"></a> <a href="docs/CHANGES.md"><img src="docs/badges/version-ar.png" alt="النسخة 16" height="30"></a> <a href="docs/DATABASE_PLAN.md"><img src="docs/badges/database-ar.png" alt="قاعدة بيانات مشتركة ومباشرة" height="30"></a>
+<a href="README.md"><img src="docs/badges/languages-ar.png" alt="العربية والإنجليزية" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/tested-ar.png" alt="جرّبه أشخاص حقيقيون من 15 إلى 17 ديسمبر" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/milestone3-ar.png" alt="اجتازت المرحلة الثالثة" height="30"></a> <a href="docs/CHANGES.md"><img src="docs/badges/version-ar.png" alt="النسخة 17" height="30"></a> <a href="docs/DATABASE_PLAN.md"><img src="docs/badges/database-ar.png" alt="قاعدة بيانات مشتركة ومباشرة" height="30"></a>
 </p>
 
 

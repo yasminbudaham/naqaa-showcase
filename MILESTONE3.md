@@ -27,15 +27,15 @@ Real people outside the team used the working core themselves. Roles only, no na
 
 | Tester | Role | Date | How | What they did | What happened | What they said |
 |---|---|---|---|---|---|---|
-| T1 | Visitor with a free account (friend) | 15 Dec | Remotely, on her phone, live link | Registered, reported a sea turtle caught in a fishing net (Sila beach) with a photo, tracked DR-1005 | The report reached the admin on another device; the admin checked it and sent it to the wildlife team | (Arabic) She could make the report, but there was no way to scan the QR code inside the app |
-| T2 | Visitor, no account (friend) | 15 Dec | Remotely, on her phone, live link | Reported an injured gazelle (Hameem desert camp) with a photo and an Arabic note, got DR-1006 | The report reached the admin within seconds | (Arabic) Overall nice, but no way to send the report number to her email instead of her phone number |
+| T1 | Visitor with a free account (friend) | 15&nbsp;Dec | Remotely, on her phone, live link | Registered, reported a sea turtle caught in a fishing net (Sila beach) with a photo, tracked DR-1005 | The report reached the admin on another device; the admin checked it and sent it to the wildlife team | (Arabic) She could make the report, but there was no way to scan the QR code inside the app |
+| T2 | Visitor, no account (friend) | 15&nbsp;Dec | Remotely, on her phone, live link | Reported an injured gazelle (Hameem desert camp) with a photo and an Arabic note, got DR-1006 | The report reached the admin within seconds | (Arabic) Overall nice, but no way to send the report number to her email instead of her phone number |
 
 Both testers used Arabic, fake details and AI pictures, and agreed that their words can be used without their names or numbers.
 
 ### Testing after Milestone 3
 | Tester | Role | Date | How | What they did | What they asked | Answer |
 |---|---|---|---|---|---|---|
-| T3 | Visitor, no account (role to be added) | 17 Dec | Remotely, scanned the printed test QR sign for the Al Warqa'a 1 test spot (Dubai, not Al Dhafra) | Reported rubbish with 2 photos and got DR-1012 | Can it work with no internet, from scanning the sign to opening the page? | After the first visit the report page opens with no signal, and a report made offline is saved on the phone and sent when the signal is back. The very first scan needs internet. Weak signal at camps is part of the pilot plan. |
+| T3 | Visitor, no account (role to be added) | 17&nbsp;Dec | Remotely, scanned the printed test QR sign for the Al Warqa'a 1 test spot (Dubai, not Al Dhafra) | Reported rubbish with 2 photos and got DR-1012 | Can it work with no internet, from scanning the sign to opening the page? | After the first visit the report page opens with no signal, and a report made offline is saved on the phone and sent when the signal is back. The very first scan needs internet. Weak signal at camps is part of the pilot plan. |
 
 **Testing:** the first tests took place on 15 Dec 2026, with feedback given by WhatsApp. The online feedback form was added after that, so those answers are copied into the form by the team from 16 Dec. Testing is still going on: new testers fill in the form themselves. [docs/evidence-log.csv](docs/evidence-log.csv) shows which, for each answer.
 

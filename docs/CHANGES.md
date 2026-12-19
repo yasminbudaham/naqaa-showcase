@@ -4,25 +4,36 @@ Newest first. Every version stays below, so the whole journey can be checked.
 
 | Version | Date | In short |
 |---|---|---|
-| [Version 16](#version-16-19-dec--النسخة-16) | 19 Dec | JUDGES.md, clear Track messages, Guardian card fixes, working source links |
-| [Version 15](#version-15-18-dec--النسخة-15) | 18-19 Dec | How it works page, new Guardian card, readable track labels, Data reports page, Changes since Milestone 3, Who runs it and what it costs, feedback form note |
-| [Version 14.2](#version-142-17-dec--النسخة-142) | 17 Dec | README in judges' order, English and Arabic pitch decks, loading screen on Try it live |
-| [Version 14.1](#version-141-17-dec--النسخة-141) | 17 Dec | New README top (judges row first), build log, video slider, numbers with sources, light deck viewer |
-| [Version 14](#version-14-16-dec--النسخة-14) | 16 Dec | Fresh screenshots (Arabic ones in the Arabic README), demo and how-to videos on their own pages, pilot plan, lighter pitch deck cover |
-| [Version 13.2](#version-132-16-dec--النسخة-132) | 16 Dec | README: badges, 3 screens "In 30 seconds", "At a glance" numbers; AI tools named (ChatGPT, Canva); demo video length |
-| [Version 13.1](#version-131-16-dec--النسخة-131) | 16 Dec | Welcome window stays in the phone view, lighter feedback banner with the full logo, README links in order of importance, AI tools used, testing note |
-| [Version 13](#version-13-16-dec--النسخة-13) | 16 Dec | Pitch deck as slides with Back and Next, videos play in the browser, Guide for Judges as PDF, pitch deck says "live web app, no download" |
-| [Version 12](#version-12-16-dec--النسخة-12) | 16 Dec | Pitch deck, 4 new how-to videos, updated flow charts, privacy and database pages |
-| [Version 11](#version-11-16-dec--النسخة-11) | 16 Dec | "Is it really clean?" confirm or reopen, Guardian card, sign-in errors and rules on the form, phone view for laptops |
-| [Version 7](#version-7-14-dec-night--النسخة-7) | 14 Dec, night | Track pop-up (DR- fixed), My reports first, menus by account, map under pop-ups, shared database ready, new videos and flow charts |
-| [Version 6](#version-6-14-dec--النسخة-6) | 14 Dec | Change place, Other with a text box, 4 home boxes that each do something, transparent tab icon, Arabic menu order |
-| [Version 5](#version-5-13-dec--النسخة-5) | 13 Dec | Naqaa renamed to Dirtna, one sign-in card, in-app QR scanner, photos and videos, tips, Your impact |
-| [Version 4](#version-4-12-dec-afternoon--النسخة-4) | 12 Dec, afternoon | Tab title with the Arabic slogan, transparent tab icon, new line icons, menu in the same place in both languages |
-| [12 Dec](#what-changed-on-12-dec--ما-الذي-تغيّر-في-12-ديسمبر) | 12 Dec | Real coastline map, partners, welcome cards, reference number shown once, new Arabic font |
-| [11 Dec](#11-dec-update--تحديث-11-ديسمبر) | 11 Dec | Optional visitor accounts, staff approval, showcase README, proposal, flowchart |
-| [Check-in 2](#check-in-2-10-dec--المرحلة-الثانية) | 10 Dec | First working prototype in English and Arabic |
-| [Check-in 1](#check-in-1-5-dec--المرحلة-الأولى) | 5 Dec | QR sign at the place, no app or account |
-| [First idea](#first-idea-1-dec--الفكرة-الأولى) | 1 Dec | Early warning for coastal pollution |
+| [Version&nbsp;17](#version-17-19-dec--النسخة-17) | 19&nbsp;Dec | Track shows the last search only, sign-in field checks, Guardian badges, partners download coloured Excel reports |
+| [Version&nbsp;16](#version-16-19-dec--النسخة-16) | 19&nbsp;Dec | JUDGES.md, clear Track messages, Guardian card fixes, working source links |
+| [Version&nbsp;15](#version-15-18-dec--النسخة-15) | 18-19&nbsp;Dec | How it works page, new Guardian card, readable track labels, Data reports page, Changes since Milestone 3, Who runs it and what it costs, feedback form note |
+| [Version&nbsp;14.2](#version-142-17-dec--النسخة-142) | 17&nbsp;Dec | README in judges' order, English and Arabic pitch decks, loading screen on Try it live |
+| [Version&nbsp;14.1](#version-141-17-dec--النسخة-141) | 17&nbsp;Dec | New README top (judges row first), build log, video slider, numbers with sources, light deck viewer |
+| [Version&nbsp;14](#version-14-16-dec--النسخة-14) | 16&nbsp;Dec | Fresh screenshots (Arabic ones in the Arabic README), demo and how-to videos on their own pages, pilot plan, lighter pitch deck cover |
+| [Version&nbsp;13.2](#version-132-16-dec--النسخة-132) | 16&nbsp;Dec | README: badges, 3 screens "In 30 seconds", "At a glance" numbers; AI tools named (ChatGPT, Canva); demo video length |
+| [Version&nbsp;13.1](#version-131-16-dec--النسخة-131) | 16&nbsp;Dec | Welcome window stays in the phone view, lighter feedback banner with the full logo, README links in order of importance, AI tools used, testing note |
+| [Version&nbsp;13](#version-13-16-dec--النسخة-13) | 16&nbsp;Dec | Pitch deck as slides with Back and Next, videos play in the browser, Guide for Judges as PDF, pitch deck says "live web app, no download" |
+| [Version&nbsp;12](#version-12-16-dec--النسخة-12) | 16&nbsp;Dec | Pitch deck, 4 new how-to videos, updated flow charts, privacy and database pages |
+| [Version&nbsp;11](#version-11-16-dec--النسخة-11) | 16&nbsp;Dec | "Is it really clean?" confirm or reopen, Guardian card, sign-in errors and rules on the form, phone view for laptops |
+| [Version&nbsp;7](#version-7-14-dec-night--النسخة-7) | 14 Dec, night | Track pop-up (DR- fixed), My reports first, menus by account, map under pop-ups, shared database ready, new videos and flow charts |
+| [Version&nbsp;6](#version-6-14-dec--النسخة-6) | 14&nbsp;Dec | Change place, Other with a text box, 4 home boxes that each do something, transparent tab icon, Arabic menu order |
+| [Version&nbsp;5](#version-5-13-dec--النسخة-5) | 13&nbsp;Dec | Naqaa renamed to Dirtna, one sign-in card, in-app QR scanner, photos and videos, tips, Your impact |
+| [Version&nbsp;4](#version-4-12-dec-afternoon--النسخة-4) | 12 Dec, afternoon | Tab title with the Arabic slogan, transparent tab icon, new line icons, menu in the same place in both languages |
+| [12 Dec](#what-changed-on-12-dec--ما-الذي-تغيّر-في-12-ديسمبر) | 12&nbsp;Dec | Real coastline map, partners, welcome cards, reference number shown once, new Arabic font |
+| [11 Dec](#11-dec-update--تحديث-11-ديسمبر) | 11&nbsp;Dec | Optional visitor accounts, staff approval, showcase README, proposal, flowchart |
+| [Check-in 2](#check-in-2-10-dec--المرحلة-الثانية) | 10&nbsp;Dec | First working prototype in English and Arabic |
+| [Check-in 1](#check-in-1-5-dec--المرحلة-الأولى) | 5&nbsp;Dec | QR sign at the place, no app or account |
+| [First idea](#first-idea-1-dec--الفكرة-الأولى) | 1&nbsp;Dec | Early warning for coastal pollution |
+
+# Version 17 (19 Dec) | النسخة 17
+
+| What changed | Why |
+|---|---|
+| Track: only the last search shows; each mistake has its own message | Tester check on 19 Dec |
+| Sign in: each empty field says "This field is required" next to it | Clearer forms |
+| Guardian card: badges at the top instead of a long sentence | Feedback from the team owner |
+| Data reports: partners can download the short and full Excel reports (free during the pilot); the Excel colours each type and adds a "Needs attention" sheet (reopened, or urgent and not cleared) | Feedback from the team owner |
+| JUDGES.md: pitch deck link and the flows for each type of user; tables keep version and date on one line | Feedback from the team owner |
 
 # Version 16 (19 Dec) | النسخة 16
 

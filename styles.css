@@ -638,3 +638,14 @@ html,body{overflow-x:clip}
 /* v16 guardian */
 .gd-code small{display:block;font-size:10px;letter-spacing:1px;opacity:.75;font-family:inherit}
 .gd-st{max-width:100%}
+
+/* v17 field errors */
+.inerr{border-color:#c0392b!important;box-shadow:0 0 0 3px #c0392b22!important;background:#fff8f7!important}
+.inerrmsg{display:block;color:#b42318;font-size:14px;margin-top:4px}
+.inerrmsg:before{content:"⚠ "}
+
+/* v17 guardian badges */
+.gd-badges{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}
+.gd-b{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 12px;background:#ffffff1f;border:1px solid #ffffff40;color:#ffffffb3;font-size:15px}
+.gd-b b{font-weight:600}.gd-b small{font-size:12px;background:#0003;border-radius:10px;padding:1px 7px}
+.gd-b.on{background:#F4C95D;color:#3a2a00;border-color:#F4C95D}.gd-b.on i{font-style:normal;font-weight:bold}

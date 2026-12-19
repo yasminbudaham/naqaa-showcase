@@ -1,11 +1,12 @@
 # Dirtna | ديرتنا: proof for the judges
 
 Everything the judges need in one place: what works, how it works, how to run it, what is new, and what is real.
-Track 1 (Environment) · Team Nakhla · Version 16 (19 Dec 2026)
+Track 1 (Environment) · Team Nakhla · Version 17 (19 Dec 2026)
 
 ## 1. Try it in 2 minutes
 **Live app:** https://yasminbudaham.github.io/dirtna-showcase/ (any phone or laptop, no install, English and Arabic)
 **Demo video:** https://yasminbudaham.github.io/dirtna-showcase/docs/videos.html?only=demo
+**Pitch deck:** https://yasminbudaham.github.io/dirtna-showcase/docs/deck.html (English and Arabic)
 **Phone view on a laptop:** https://yasminbudaham.github.io/dirtna-showcase/docs/phone.html
 
 | Try this | How | What you should see |
@@ -14,7 +15,7 @@ Track 1 (Environment) · Team Nakhla · Version 16 (19 Dec 2026)
 | Track a report | Tap **Track**, type one of the numbers below | The steps: received, checked, team on the way, cleared |
 | Admin | Sign in **admin / Admin@2026**, choose Admin | Control room: check reports, send them to a team, approve accounts, Data reports |
 | Field team | Sign in **team / Team@2026** | My tasks: on my way, then cleared with an after photo |
-| Partner (view only) | Sign in **partner / Partner@2026** | Map and numbers, Data reports (request a report) |
+| Partner (view only) | Sign in **partner / Partner@2026** | Map and numbers, Data reports (download the Excel reports) |
 | Registered visitor | Sign in **yasmin / Yasmin@2026** | My reports and the Guardian card with place stamps |
 
 **Report numbers to try in Track** (sample data, always there):
@@ -46,7 +47,14 @@ All accounts: [docs/TRY_THE_DEMO.md](docs/TRY_THE_DEMO.md)
 
 **Data flow:** visitor phone → report (type, place, photos, time) → shared database (`items` table) → admin checks it and sends it to the right team (injured animals go to wildlife as urgent) → field team marks it *on the way*, then *cleared* with an after photo → the visitor confirms it is really clean, or reopens it with a new photo.
 
-**Data structure (prototype):** one Supabase table, `items`. Each row is one record (a report, an account or a place) with its details as JSON. A report keeps: `code` (DR-1004), `type`, `place`, `photos`, `status`, `history` (who changed what and when), `team`, `reporter` (only for signed-in visitors), `confirmed` and `reopened`. The full table design for the pilot: [docs/DATABASE_PLAN.md](docs/DATABASE_PLAN.md). Flows for every role: [docs/flows/](docs/flows/README.md).
+**Data structure (prototype):** one Supabase table, `items`. Each row is one record (a report, an account or a place) with its details as JSON. A report keeps: `code` (DR-1004), `type`, `place`, `photos`, `status`, `history` (who changed what and when), `team`, `reporter` (only for signed-in visitors), `confirmed` and `reopened`. The full table design for the pilot: [docs/DATABASE_PLAN.md](docs/DATABASE_PLAN.md). 
+
+**Flows by type of user** (what each user can see and do):
+- [Visitor (guest, no account)](docs/flows/visitor.md)
+- [Registered visitor](docs/flows/registered-visitor.md)
+- [Field team member](docs/flows/field-team.md)
+- [Admin](docs/flows/admin.md)
+- [Partner organisation (view only)](docs/flows/partner.md)
 
 ## 4. Technical notes
 - Plain HTML, CSS and JavaScript. **No build step.** Main files: `index.html`, `app.js` (all pages), `data.js` (places, types, teams, demo accounts), `map.js` (maps), `cloud.js` (shared database sync), `sw.js` (works offline after the first visit).
