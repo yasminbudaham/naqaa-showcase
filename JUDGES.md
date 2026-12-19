@@ -1,7 +1,7 @@
 # Dirtna | ديرتنا: proof for the judges
 
 Everything the judges need in one place: what works, how it works, how to run it, what is new, and what is real.
-Track 1 (Environment) · Team Nakhla · Version 17 (19 Dec 2026)
+Track 1 (Environment) · Team Nakhla · Version 17.1 (19 Dec 2026)
 
 ## 1. Try it in 2 minutes
 **Live app:** https://yasminbudaham.github.io/dirtna-showcase/ (any phone or laptop, no install, English and Arabic)
@@ -16,7 +16,7 @@ Track 1 (Environment) · Team Nakhla · Version 17 (19 Dec 2026)
 | Admin | Sign in **admin / Admin@2026**, choose Admin | Control room: check reports, send them to a team, approve accounts, Data reports |
 | Field team | Sign in **team / Team@2026** | My tasks: on my way, then cleared with an after photo |
 | Partner (view only) | Sign in **partner / Partner@2026** | Map and numbers, Data reports (download the Excel reports) |
-| Registered visitor | Sign in **yasmin / Yasmin@2026** | My reports and the Guardian card with place stamps |
+| Registered visitor | Sign in **yasmin / Yasmin@2026** | My reports and the Footprint Pass with place stamps |
 
 **Report numbers to try in Track** (sample data, always there):
 
@@ -67,7 +67,7 @@ All accounts: [docs/TRY_THE_DEMO.md](docs/TRY_THE_DEMO.md)
 |---|---|---|
 | The report starts **at the place**: a fixed QR sign fills in the place, so any visitor reports in under a minute with no app, no UAE PASS, no account | Scan a sign from [docs/QR_Signs_Dirtna.pdf](docs/QR_Signs_Dirtna.pdf), or tap Report | `app.js`: `scanSign()`, `scanDone()` |
 | The visitor **closes the loop**: confirms it is really clean, or reopens it with a photo | Track `1004`, then open a cleared report | `app.js`: `cleanBox()`, `confirmClean()`, `reopenAsk()`, `reopenSend()` |
-| **Guardian card**: a place stamp each time a report is cleared, to keep visitors reporting | Sign in as yasmin → Guardian card | `app.js`: `guardStamps()` |
+| **Footprint Pass**: a place stamp each time a report is cleared, to keep visitors reporting | Sign in as yasmin → Footprint Pass | `app.js`: `guardStamps()` |
 | **Data reports**: every case turned into an Excel report, with no personal data | Sign in as admin → Data reports | `app.js`: `drExcel()`, `xlsx()` (Excel made in the browser, no library) |
 
 How it differs from TAMM, the DMT WhatsApp service and 800555: README section [How Dirtna fits with what already exists](README.md#how-dirtna-fits-with-what-already-exists).

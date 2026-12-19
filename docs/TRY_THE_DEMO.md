@@ -26,7 +26,7 @@ All accounts are shared here, so anyone can try every type of user.
 6. **Registered visitor:** sign in as yasmin / Yasmin@2026 → **Report** shows **My reports** first (2 example reports) → **Report something new** → send. Home shows **Your impact**.
 7. **Partner:** sign in as partner / Partner@2026 → read-only view of every report and the map.
 8. **Is it really clean? (Version 11):** press **Track** and type a cleared report number, for example **1001** → **Yes, it is clean**, or **Still dirty: reopen with a photo**. Sign in as admin: the reopened report shows **Reopened by visitor** at the top of Open.
-9. **Guardian card (Version 11):** sign in as yasmin / Yasmin@2026 → **Guardian card** (menu, or the green card at the top of My account) → a stamp for each place cleared.
+9. **Footprint Pass (Version 11):** sign in as yasmin / Yasmin@2026 → **Footprint Pass** (menu, or the green card at the top of My account) → a stamp for each place cleared.
 10. **On a laptop:** open [docs/phone.html](https://yasminbudaham.github.io/dirtna-showcase/docs/phone.html) to see the app as a phone, with a button for each type of user.
 
 Flows for each type of user: [docs/flows/](flows/README.md)

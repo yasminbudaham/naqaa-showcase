@@ -180,7 +180,7 @@ function nav(active) {
   const items = [["home", "home", "Home", "الرئيسية"], ["how", "info", "How it works", "كيف تعمل"]];
   if (!se || se.role === "visitor") items.push(["report", "camera", "Report", "بلّغ"], ["track", "search", "Track", "تتبع"]);
   if (!se) { /* v14: Sign in is a button at the top of every page */ }
-  else if (se.role === "visitor") items.push(["me", "user", "My account", "حسابي"], ["guardian", "shield", "Guardian card", "بطاقة الحارس"]);
+  else if (se.role === "visitor") items.push(["me", "user", "My account", "حسابي"], ["guardian", "shield", "Footprint Pass", "بطاقة الأثر"]);
   else if (se.role === "team") items.push(["team", "tasks", "My tasks", "مهامي"], ["signs", "qr", "QR signs", "لوحات QR"]);
   else if (se.role === "partner") items.push(["partner", "users", "Partner view", "عرض الشريك"], ["data", "chart", "Data reports", "تقارير البيانات"]);
   else items.push(["admin", "control", "Control room", "غرفة التحكم"], ["data", "chart", "Data reports", "تقارير البيانات"], ["signs", "qr", "QR signs", "لوحات QR"]);
@@ -660,14 +660,14 @@ function welcome(role) {
   modal(`<div class="welcome"><div class="wic">${ic(ROLES[role].i, "big")}</div>${role === "visitor" ? "" : `<div class="note">${t(ROLES[role].en, ROLES[role].ar)}</div>`}<h2>${body[0]}</h2><p>${body[1]}</p><div class="row" style="justify-content:center">${body[2]}</div></div>`);
 }
 function logout() { closeModal(); S.session = null; store.set("nq_session", null); location.hash = "#/"; render(); }
-/* v11: Guardian card (بطاقة حارس الديرة): one place stamp for each place where your report was cleared */
+/* v11: Footprint Pass (بطاقة الأثر): one place stamp for each place where your report was cleared */
 const GUARD_LEVELS = [[1, "🌱", "Friend of the Dhafra", "صديق الظفرة", "Your first cleared place.", "أول مكان تمت معالجته."], [3, "🐢", "Sea and sand guardian", "حارس البحر والرمل", "3 places cleared or an animal helped.", "3 أماكن تمت معالجتها أو حيوان تمت مساعدته."], [5, "🏜️", "Desert guardian", "حارس الصحراء", "5 places cleared. A thank-you card you can share.", "5 أماكن. بطاقة شكر تقدر تشاركها."], [8, "🌴", "Dhafra guardian", "حارس الظفرة", "8 places across beaches and desert.", "8 أماكن بين الشواطئ والصحراء."]];
 function guardStamps(un) {
   const st = {}; DB.reports.filter(r => r.reporter === un && r.status === "cleared").forEach(r => { const c = r.history.filter(h => h.status === "cleared").pop() || {}; if (!st[r.place] || (r.type === "animal")) st[r.place] = { r, at: c.at || r.createdAt }; });
   return Object.values(st).sort((a, b) => String(a.at).localeCompare(String(b.at)));
 }
 VIEWS.guardian = function () {
-  const u = me(); if (!u || S.session.role !== "visitor") return `<div class="gd-join"><div class="gd-badge">🛡️</div><h2>${t("Guardian card", "بطاقة حارس الديرة")}</h2><p>${t("Join free to collect a stamp for every place you help clean. You can still report without an account.", "سجّل مجاناً لتجمع ختم لكل مكان تساعد في تنظيفه. وتقدر تبلّغ بدون حساب.")}</p><div class="row" style="justify-content:center"><a class="btn green" href="#/login" onclick="S.showRegister=true;S.staffReq=false">${t("Join free", "سجّل مجاناً")}</a><a class="btn ghost" href="#/login" onclick="S.showRegister=false">${t("Sign in", "الدخول")}</a></div></div>`;
+  const u = me(); if (!u || S.session.role !== "visitor") return `<div class="gd-join"><div class="gd-badge">🛡️</div><h2>${t("Footprint Pass", "بطاقة الأثر")}</h2><p>${t("Join free to collect a stamp for every place you help clean. You can still report without an account.", "سجّل مجاناً لتجمع ختم لكل مكان تساعد في تنظيفه. وتقدر تبلّغ بدون حساب.")}</p><div class="row" style="justify-content:center"><a class="btn green" href="#/login" onclick="S.showRegister=true;S.staffReq=false">${t("Join free", "سجّل مجاناً")}</a><a class="btn ghost" href="#/login" onclick="S.showRegister=false">${t("Sign in", "الدخول")}</a></div></div>`;
   const ss = guardStamps(u.username), n = ss.length, code = "GD-" + (hashPw(u.username, "guard") + "").replace(/\W/g, "").slice(-4).toUpperCase(), slots = Math.max(5, Math.ceil((n + 1) / 5) * 5);
   const open = DB.reports.filter(r => r.reporter === u.username && !["cleared", "rejected"].includes(r.status)).length;
   const lv = GUARD_LEVELS.filter(g => n >= g[0]).pop(), nx = GUARD_LEVELS.find(g => n < g[0]), pct = Math.min(100, Math.round(n / 8 * 100)), C = 2 * Math.PI * 52;
@@ -675,9 +675,9 @@ VIEWS.guardian = function () {
   return `<div class="gd">
   <section class="gd-card"><div class="gd-waves"></div><div class="gd-top"><span class="gd-brand"><img src="assets/logo-loader.webp" alt="">DIRTNA · ديرتنا</span><span class="gd-code" title="${t("Your card number. Show it at a clean-up day or share it with the team.", "رقم بطاقتك. أظهره في يوم التنظيف أو شاركه مع الفريق.")}"><small>${t("Card no.", "رقم البطاقة")}</small>${esc(code)}</span></div>
     <div class="gd-mid"><div class="gd-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="bg"/><circle cx="60" cy="60" r="52" class="fg" style="stroke-dasharray:${C};stroke-dashoffset:${C * (1 - pct / 100)}"/></svg><div><b>${n}</b><small>${t("places", "أماكن")}</small></div></div>
-      <div class="gd-who"><small>${t("Guardian card", "بطاقة حارس الديرة")}</small><h1>${lv ? `${lv[1]} ${t(lv[2], lv[3])}` : t("New guardian", "حارس جديد")}</h1>
+      <div class="gd-who"><small>${t("Footprint Pass", "بطاقة الأثر")}</small><h1>${lv ? `${lv[1]} ${t(lv[2], lv[3])}` : t("New guardian", "حارس جديد")}</h1>
       <div class="gd-badges">${GUARD_LEVELS.map(g => `<span class="gd-b ${n >= g[0] ? "on" : ""}">${g[1]} <b>${t(g[2], g[3])}</b>${n >= g[0] ? `<i>✓</i>` : `<small>${n}/${g[0]}</small>`}</span>`).join("")}</div>
-      ${since ? `<span class="gd-since">${t("Guardian since", "حارس منذ")} ${since}</span>` : ""}</div></div>
+      ${since ? `<span class="gd-since">${t("Footprint Pass since", "بطاقة الأثر منذ")} ${since}</span>` : ""}</div></div>
     <p class="gd-how">${t("A place stamp each time your report is cleared. Confirm it is really clean to help the team.", "ختم المكان كل ما تمت معالجة بلاغك. أكّد إنه صار نظيف عشان تساعد الفريق.")}</p></section>
   <div class="card"><div class="gd-h"><h2>${ic("pin")} ${t("My place stamps", "أختام أماكني")} · ${n}</h2><a class="btn green sm" href="#/report">${ic("camera")} ${t("Next report", "بلاغ جديد")}</a></div>
     <div class="gd-stamps">${Array.from({ length: slots }, (_, i) => { const x = ss[i]; if (!x) return `<div class="gd-st e"><span>+</span><small>${t("next place", "المكان القادم")}</small></div>`; const r = x.r, ph = (r.photos || []).find(p => /^(data:image|https?:|assets\/)/.test(p));
@@ -692,7 +692,7 @@ VIEWS.me = function () {
   const u = me(); if (!u || S.session.role !== "visitor") return VIEWS.login();
   const mine = DB.reports.filter(r => r.reporter === u.username).slice().reverse();
   const cleared = mine.filter(r => r.status === "cleared").length, places = new Set(mine.map(r => r.place)).size;
-  return `<a class="kpromo" href="#/guardian">${ic("shield")}<span><b>${t("My Guardian card", "بطاقة حارس الديرة")}</b><small>${guardStamps(u.username).length} ${t("places helped · see your level", "أماكن ساعدت فيها · شوف مستواك")}</small></span>${ic("arrow")}</a><div class="card"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><h2 style="margin:0">${ic("user")} ${esc(u.name)}</h2><span class="note">@${esc(u.username)}</span>
+  return `<a class="kpromo" href="#/guardian">${ic("shield")}<span><b>${t("My Footprint Pass", "بطاقة الأثر")}</b><small>${guardStamps(u.username).length} ${t("places helped · see your level", "أماكن ساعدت فيها · شوف مستواك")}</small></span>${ic("arrow")}</a><div class="card"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><h2 style="margin:0">${ic("user")} ${esc(u.name)}</h2><span class="note">@${esc(u.username)}</span>
       <a class="btn green sm" style="margin-inline-start:auto" href="#/report">${ic("camera")} ${t("New report", "بلاغ جديد")}</a></div>
     <div class="kpis" style="margin-top:12px"><div class="kpi"><b>${mine.length}</b>${t("reports sent", "بلاغات مرسلة")}</div><div class="kpi"><b>${cleared}</b>${t("cleared thanks to you", "تمت معالجتها بفضلك")}</div><div class="kpi"><b>${places}</b>${t("places helped", "أماكن ساعدت فيها")}</div></div>
     <label>${t("Mobile (optional, filled in on your reports)", "الجوال (اختياري، يُعبأ في بلاغاتك)")}</label>

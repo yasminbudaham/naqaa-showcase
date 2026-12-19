@@ -12,7 +12,7 @@ Tatweer Hackathon Edition 2 · Track 1: Environment · Al Dhafra</p>
 </p>
 
 <p align="center">
-<a href="README.ar.md"><img src="docs/badges/languages-en.png" alt="English and Arabic" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/tested-en.png" alt="Tested by real people, 15 to 17 Dec" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/milestone3-en.png" alt="Milestone 3 passed" height="30"></a> <a href="docs/CHANGES.md"><img src="docs/badges/version-en.png" alt="Version 17" height="30"></a> <a href="docs/DATABASE_PLAN.md"><img src="docs/badges/database-en.png" alt="Shared live database" height="30"></a>
+<a href="README.ar.md"><img src="docs/badges/languages-en.png" alt="English and Arabic" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/tested-en.png" alt="Tested by real people, 15 to 17 Dec" height="30"></a> <a href="MILESTONE3.md"><img src="docs/badges/milestone3-en.png" alt="Milestone 3 passed" height="30"></a> <a href="docs/CHANGES.md"><img src="docs/badges/version-en.png" alt="Version 17.1" height="30"></a> <a href="docs/DATABASE_PLAN.md"><img src="docs/badges/database-en.png" alt="Shared live database" height="30"></a>
 </p>
 
 <p align="center"><b>👩‍⚖️ Judges: start with <a href="JUDGES.md">JUDGES.md</a></b> (what is live, how it works, how to run it, what is new)</p>
@@ -54,16 +54,16 @@ Dirtna starts from a **QR sign at the place itself**.
 
 **Testing:** the first tests took place on 15 Dec 2026, with feedback given by WhatsApp. The online feedback form was added after that, so those answers are copied into the form by the team from 16 Dec. Testing is still going on: new testers fill in the form themselves. Every real contact and test is logged with its date in [docs/evidence-log.csv](docs/evidence-log.csv), using initials or roles only for privacy, and it shows how each answer came in. If it is not in the log, it is not claimed.
 
-**Working now:** QR sign to report (scanned inside the app on phones), photos and short videos, Track pop-up (type only the number) with before and after photos, admin and team flow, real coastline map and numbers, English and Arabic on all devices, optional visitor accounts with My reports first, partner view, staff approval, shared online database on (since 15 Dec, reports reach the team's phones), feedback form with no sign-in, "Is it really clean?" (the visitor confirms the clean-up or reopens it with a photo), Guardian card with a stamp for each place helped, sign-in rules and errors shown on the form (Version 11).
+**Working now:** QR sign to report (scanned inside the app on phones), photos and short videos, Track pop-up (type only the number) with before and after photos, admin and team flow, real coastline map and numbers, English and Arabic on all devices, optional visitor accounts with My reports first, partner view, staff approval, shared online database on (since 15 Dec, reports reach the team's phones), feedback form with no sign-in, "Is it really clean?" (the visitor confirms the clean-up or reopens it with a photo), Footprint Pass with a stamp for each place helped, sign-in rules and errors shown on the form (Version 11).
 **Planned:** phone notifications for teams, time to clear and busy days for the municipality, pilot with real signs after the hackathon (see the pilot plan). The database plan: [docs/DATABASE_PLAN.md](docs/DATABASE_PLAN.md). Details: [proposal](docs/Dirtna_Proposal_Updated.pdf). Switch on the shared database: [docs/DATABASE_SETUP.md](docs/DATABASE_SETUP.md). Messages after a report (phase 2, after the milestones): [docs/PHASE2_MESSAGES.md](docs/PHASE2_MESSAGES.md).
 
 ## Changes since Milestone 3
 Milestone 3 was submitted on 15 Dec 2026. Since then:
 - **From real users:** a third tester (T3, 17 Dec) asked what happens with no internet. Answered: after the first visit the page opens offline and the report is sent when the signal is back.
-- **For visitors:** a new How it works page with "Who are you? Pick one", a new Guardian card with place stamps, easy-to-read track labels, and Sign in on every page.
+- **For visitors:** a new How it works page with "Who are you? Pick one", a new Footprint Pass with place stamps, easy-to-read track labels, and Sign in on every page.
 - **For staff and partners:** a Data reports page that turns all cases into an Excel report (no visitor names or numbers).
 - **Showing it:** pitch deck in English and Arabic, demo and how-to videos, a Guide for Judges, numbers with sources, and the build log below.
-- **For the judges (19 Dec):** [JUDGES.md](JUDGES.md) with what is live and what is sample, clear Track messages, and the Guardian card fixes.
+- **For the judges (19 Dec):** [JUDGES.md](JUDGES.md) with what is live and what is sample, clear Track messages, and the Footprint Pass fixes.
 - **Planning:** a pilot plan and "Who runs it and what it costs".
 
 Every change, version by version: [docs/CHANGES.md](docs/CHANGES.md)
@@ -151,10 +151,10 @@ Why not now: signs on public beaches and camps need permission first, and real r
 | **First&nbsp;idea** | 1&nbsp;Dec | Early warning for coastal pollution (oil, beach waste, ghost nets). Too wide for 19 days, so it was narrowed to a sign at the place. |
 | **Check&#8209;in&nbsp;1** | 5&nbsp;Dec | A QR sign at the place itself: visitors send a photo in under a minute, no app or account, and follow it until cleared. |
 | **Check&#8209;in&nbsp;2** | 10&nbsp;Dec | Working prototype in English and Arabic: report and tracking, staff sign-in, admin dashboard, team tasks, QR signs, demo video. |
-| **Update&nbsp;1** | 11&#8209;15&nbsp;Dec | Optional visitor accounts, staff approval with roles and teams, coastline map, renamed from Naqaa to Dirtna, in-app QR scanner, photos and videos, "Is it really clean?", Guardian card, shared database, Send to my email, feedback form. [All changes](docs/CHANGES.md) · [Feedback form](https://yasminbudaham.github.io/dirtna-showcase/feedback/) |
+| **Update&nbsp;1** | 11&#8209;15&nbsp;Dec | Optional visitor accounts, staff approval with roles and teams, coastline map, renamed from Naqaa to Dirtna, in-app QR scanner, photos and videos, "Is it really clean?", Footprint Pass, shared database, Send to my email, feedback form. [All changes](docs/CHANGES.md) · [Feedback form](https://yasminbudaham.github.io/dirtna-showcase/feedback/) |
 | **Milestone&nbsp;3** | 16&nbsp;Dec | ✅ **Passed**, with 2 real testers whose feedback changed the app. [Who tested it](MILESTONE3.md) |
 | **Update&nbsp;2** | 17&nbsp;Dec | A third tester asked about no internet (it works after the first visit); Sign in on every page; phone view note. [Evidence log](docs/evidence-log.csv) · [All changes](docs/CHANGES.md) |
-| **Final** | 19&nbsp;Dec | Version 15: How it works page, new Guardian card, Data reports page for staff and partners. Final submission. The pilot comes after the hackathon ([pilot plan](#pilot-plan-after-the-hackathon)). |
+| **Final** | 19&nbsp;Dec | Version 15: How it works page, new Footprint Pass, Data reports page for staff and partners. Final submission. The pilot comes after the hackathon ([pilot plan](#pilot-plan-after-the-hackathon)). |
 
 
 ## Project files

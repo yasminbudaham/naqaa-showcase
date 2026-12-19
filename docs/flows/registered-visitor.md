@@ -19,7 +19,7 @@
 
 ## What they can do
 - **Password rules (Version 11):** 8 characters, a capital letter and a number, shown in green while typing; errors show on the form
-- **Guardian card (Version 11):** a stamp for each place cleared, with levels at 1, 3, 5 and 8 places (places only, never the name or mobile)
+- **Footprint Pass (Version 11):** a stamp for each place cleared, with levels at 1, 3, 5 and 8 places (places only, never the name or mobile)
 - Report and track like a guest, without keeping the number; the Track pop-up lists their latest reports
 - Delete their account and data from My account
 

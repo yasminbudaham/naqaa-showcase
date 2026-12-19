@@ -495,7 +495,7 @@ html,body{overflow-x:clip}
 .cleanbox.ok{border-color:#2e8b57;background:#eaf6ee;color:#2e8b57;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap}.cleanbox.ok b{font-size:16px;display:inline}
 .tag-ok{background:#2e8b57;color:#fff;border-radius:20px;padding:2px 8px;font-size:12px;margin-inline-start:6px}
 .ropics{display:flex;gap:8px;margin:6px 0}.ropics img{width:84px;height:84px;object-fit:cover;border-radius:10px}
-/* v11: Guardian card */
+/* v11: Footprint Pass */
 .khatm .kpass{background:linear-gradient(135deg,#0F5E5A,#2e8b57);color:#fff;border-radius:22px;padding:20px;margin-bottom:14px;position:relative;overflow:hidden}
 .khatm .kpass:after{content:"🐢";position:absolute;right:-14px;bottom:-34px;font-size:130px;opacity:.15}
 .khatm .kpass h1{color:#fff;margin:2px 0}.khatm .kpass p{margin:10px 0 0}.khatm .kpass small{opacity:.85;letter-spacing:1px}
@@ -560,7 +560,7 @@ html,body{overflow-x:clip}
 
 /* v15: track list status text readable */
 .trkmine .badge{flex:none;color:#fff;font-size:14px;white-space:nowrap}
-/* v15: Guardian card */
+/* v15: Footprint Pass */
 .gd{max-width:900px;margin:0 auto}
 .gd-card{position:relative;overflow:hidden;border-radius:28px;padding:22px 24px;color:#fff;background:linear-gradient(135deg,#0B3F3C 0%,#0F6B63 45%,#2E8B57 100%);box-shadow:0 18px 40px rgba(15,94,90,.25);margin:14px 0}
 .gd-waves{position:absolute;inset:auto 0 0 0;height:90px;opacity:.18;background:radial-gradient(60px 18px at 30px 70px,#fff 98%,transparent 100%) repeat-x;background-size:60px 90px}

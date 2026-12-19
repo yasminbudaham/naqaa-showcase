@@ -37,6 +37,9 @@ Both testers used Arabic, fake details and AI pictures, and agreed that their wo
 |---|---|---|---|---|---|---|
 | T3 | Visitor, no account (role to be added) | 17&nbsp;Dec | Remotely, scanned the printed test QR sign for the Al Warqa'a 1 test spot (Dubai, not Al Dhafra) | Reported rubbish with 2 photos and got DR-1012 | Can it work with no internet, from scanning the sign to opening the page? | After the first visit the report page opens with no signal, and a report made offline is saved on the phone and sent when the signal is back. The very first scan needs internet. Weak signal at camps is part of the pilot plan. |
 
+**Feedback form numbers** (each tester's answers in the online form): T1 FB-MXUP0IU70MU5 · T2 FB-MXUP2PCW6CRQ · T3 FB-MXUP53E47TYT. Also in [docs/evidence-log.csv](docs/evidence-log.csv).
+
+
 **Testing:** the first tests took place on 15 Dec 2026, with feedback given by WhatsApp. The online feedback form was added after that, so those answers are copied into the form by the team from 16 Dec. Testing is still going on: new testers fill in the form themselves. [docs/evidence-log.csv](docs/evidence-log.csv) shows which, for each answer.
 
 ## What we learned

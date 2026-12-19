@@ -16,7 +16,7 @@ Last updated: 18 Dec 2026. Dirtna is a prototype for Tatweer Hackathon Edition 2
 | Name, username, password | Only if you open an account | For My account (all your reports in one place) and for staff work | Admins. Passwords are scrambled (SHA-256) and never kept as plain text |
 | Organisation and position | Staff and partner accounts only | So admins can approve the right people | Admins |
 | "It is clean" confirmation, or a reopen with a photo and note (Version 11) | Only if a visitor chooses to | To check the clean-up really happened | Admins, the team handling it, partners, and anyone with the reference number |
-| Guardian card stamps (Version 11) | Registered visitors | Made from your own cleared reports; shows places only | Only you |
+| Footprint Pass stamps (Version 11) | Registered visitors | Made from your own cleared reports; shows places only | Only you |
 
 Dirtna does not collect your location from your phone, does not use cookies for ads, and does not sell or share data.
 

@@ -47,7 +47,7 @@ const DIRTNA = {
     { place: "hameem", type: "rubbish", note: "Camp left with food waste and cans.", hoursAgo: 1, status: "received" },
     /* Version 9.3: two example reports with AI concept photos (not real incidents) */
     { place: "moreeb", type: "animal", note: "تم رصد غزال عربي يبدو أنه مصاب في إحدى قوائمه ويواجه صعوبة في الوقوف. يرجى إرسال فريق إنقاذ الحياة الفطرية. (صورة توضيحية بالذكاء الاصطناعي)", hoursAgo: 1.5, status: "checked", photos: ["assets/reports/gazelle-liwa-ai.jpg"], v93: true },
-    /* Version 11: two cleared example reports for the demo visitor, so the Guardian card and "Is it really clean?" can be tried */
+    /* Version 11: two cleared example reports for the demo visitor, so the Footprint Pass and "Is it really clean?" can be tried */
     { place: "mirfa", type: "rubbish", note: "Plastic bottles and food boxes along the beach near the lifeguard tower. (AI photo)", hoursAgo: 52, status: "cleared", afterNote: "4 bags collected, beach checked.", photos: ["assets/reports/rubbish-beach-mirfa-ai.jpg"], by: "yasmin", v11: true, confirmed: true },
     { place: "hameem", type: "fire", note: "Fire pit still smoking after a camp, next to the dunes.", hoursAgo: 28, status: "cleared", afterNote: "Fire put out and covered with sand.", by: "yasmin", v11: true },
     { place: "zayed", type: "rubbish", note: "Rubbish bags, boxes and food containers left by the road under the trees. (AI photo)", hoursAgo: 0.5, status: "received", photos: ["assets/reports/rubbish-roadside-ai.jpg"], v93: true },
